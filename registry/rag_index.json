@@ -15411,6 +15411,1261 @@
       "sha256": "05a84bda381046912fe87e9c7297787496bc8cf95be446abc3bf291d330460d5",
       "display_name": "NSS 8 Afs 267/2017 - 38 (Rozsudek, 27.02.2019)",
       "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs267201738-rozsudek--4jsdexrmzvcg"
+    },
+    "judikatura/Afs/2019/NSS_4_Afs_211_2018_-_49.md": {
+      "sha256": "da4c5caa3d5d954186e12a0923154632050d4ec7ea023129953cd4f170010f62",
+      "display_name": "NSS 4 Afs 211/2018 - 49 (Rozsudek, 10.01.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs211201849-rozsudek--0l4ilw7pkyeq"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_272_2017_-_74.md": {
+      "sha256": "160dbe521d569e4bad30bef0ef6d51be62bddebfa076d87eb48b910e364cbcf6",
+      "display_name": "NSS 8 Afs 272/2017 - 74 (Rozsudek, 01.08.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs272201774-rozsudek--c4du137iqq10"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_273_2017_-_69.md": {
+      "sha256": "621f7511619cae7b20568f59d41f0ad268a63e57890f092e3fb7489122ba2406",
+      "display_name": "NSS 8 Afs 273/2017 - 69 (Rozsudek, 24.06.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs273201769-rozsudek--hsiyt2001n7j"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_281_2017_-_39.md": {
+      "sha256": "0aa6771655f931d1e4a087ef7aa6fa1f9caf098a03e16ce4dcaba6f78c42e417",
+      "display_name": "NSS 8 Afs 281/2017 - 39 (Rozsudek, 05.03.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs281201739-rozsudek--7drppqic5tir"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_282_2017_-_44.md": {
+      "sha256": "b80495aa5b66437382526afeeb9363ab474ad9cd40abdf2df4a9be88fea9f0d7",
+      "display_name": "NSS 8 Afs 282/2017 - 44 (Rozsudek, 28.08.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs282201744-rozsudek--pzc56ejnq0go"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_294_2018_-_35.md": {
+      "sha256": "0b80d4e4cd4605808bc1dc0041f7434181d549f816bd05c456b56e3c233569a5",
+      "display_name": "NSS 8 Afs 294/2018 - 35 (Rozsudek, 07.03.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs294201835-rozsudek--ito2cqs52fe5"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_361_2018_-_49.md": {
+      "sha256": "965dc0294712138548d96107f2e907f28043e9dda43a178888345ae3be81b96e",
+      "display_name": "NSS 8 Afs 361/2018 - 49 (Rozsudek, 21.11.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs361201849-rozsudek--zabvcac94i2f"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_3_2018_-_50.md": {
+      "sha256": "c0b5a16d5a8384f43332efbd56cc8b86872eea567094f36f8956c2d58e491654",
+      "display_name": "NSS 8 Afs 3/2018 - 50 (Rozsudek, 26.09.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs3201850-rozsudek-26-m7e5wcbugk1o"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_44_2018_-_52.md": {
+      "sha256": "ba1f1849045cdef3cbaed7e0d4f9426fafc9a7f9a1fc23ac62728f7ac958eae9",
+      "display_name": "NSS 8 Afs 44/2018 - 52 (Rozsudek, 03.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs44201852-rozsudek-0-1iemi8wzya63"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_46_2017_-_65.md": {
+      "sha256": "9b45ac1a83d0c09e40e0cbc80a2f6d7a935731ed1f42346b7b06fb8eb8ed77b2",
+      "display_name": "NSS 8 Afs 46/2017 - 65 (Rozsudek, 24.01.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs46201765-rozsudek-2-g98u8yi3fz61"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_48_2018_-_38.md": {
+      "sha256": "189a916a90a12a44859a455f8625d7b667c20d4b4140a78e8e210f8ebce10f38",
+      "display_name": "NSS 8 Afs 48/2018 - 38 (Rozsudek, 08.11.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs48201838-rozsudek-0-3smd3mza1g1s"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_4_2018_-_37.md": {
+      "sha256": "028377d91086f4228a2115d2a20bb96a7928f41a9c1993a164ff44e7e3924047",
+      "display_name": "NSS 8 Afs 4/2018 - 37 (Rozsudek, 14.03.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs4201837-rozsudek-14-a2wgjs9wb44g"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_66_2018_-_33.md": {
+      "sha256": "aa5b78a3ec1fa30065cf488109ec979649150e6f85068b4a5d6547098faff104",
+      "display_name": "NSS 8 Afs 66/2018 - 33 (Rozsudek, 27.08.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs66201833-rozsudek-2-pk7s89wdm0rr"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_71_2018_-_38.md": {
+      "sha256": "f19a9f016c3f916dd57c1005b5584b9667c35e6590020483110d17a914871ae8",
+      "display_name": "NSS 8 Afs 71/2018 - 38 (Rozsudek, 03.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs71201838-rozsudek-0-hcmi2t9oagqe"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_75_2018_-_32.md": {
+      "sha256": "66ef31215c24c70bf6c6d1754622778d542090db2c62f3d1220aeccbc8058cdf",
+      "display_name": "NSS 8 Afs 75/2018 - 32 (Rozsudek, 23.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs75201832-rozsudek-2-262uyhszrbah"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_7_2018_-_38.md": {
+      "sha256": "4a5297284e6418138ce00eb7ff04b1b1fc14929bde63a2c63670aed1b45a8b54",
+      "display_name": "NSS 8 Afs 7/2018 - 38 (Rozsudek, 17.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs7201838-rozsudek-17-cujol2r0c8f9"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_84_2019_-_27.md": {
+      "sha256": "277a020f6cbc1abc9599bcfa8c32cebad39d3cfe709c072fcaacc1b417e70ffd",
+      "display_name": "NSS 8 Afs 84/2019 - 27 (Rozsudek, 17.07.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs84201927-rozsudek-1-x56f4dh97853"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_91_2019_-_44.md": {
+      "sha256": "47b9556d5b7cf4bd7b9b647d1e1c8c96365a160c2ba29c78245f29638a182796",
+      "display_name": "NSS 8 Afs 91/2019 - 44 (Rozsudek, 14.08.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs91201944-rozsudek-1-85tk9t031142"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_92_2018_-_36.md": {
+      "sha256": "867a88be243f7f421e3bb38d65ce8f73ac68ffd729f3e07f6324375a188fb04c",
+      "display_name": "NSS 8 Afs 92/2018 - 36 (Rozsudek, 03.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs92201836-rozsudek-0-p6qr5v4augod"
+    },
+    "judikatura/Afs/2019/NSS_8_Afs_95_2019_-_31.md": {
+      "sha256": "18b891303c5cb74435c39c830a285d7e285bf1cafc2372fae4aef093375484d5",
+      "display_name": "NSS 8 Afs 95/2019 - 31 (Rozsudek, 24.07.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs95201931-rozsudek-2-elpr43lv4qua"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_103_2018_-_41.md": {
+      "sha256": "13576806f98172df787ab0eec87cff396e05484e56d6367b93584bcf9d7b42ce",
+      "display_name": "NSS 9 Afs 103/2018 - 41 (Rozsudek, 06.09.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs103201841-rozsudek--9fejj1pwysyq"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_107_2018_-_42.md": {
+      "sha256": "6dc3bd202504ee9f055474853bb2d4e8008b480ed63fd2a8a044cca119d5c1f6",
+      "display_name": "NSS 9 Afs 107/2018 - 42 (Rozsudek, 23.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs107201842-rozsudek--lgc6honpod9l"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_109_2018_-_93.md": {
+      "sha256": "44af84d7f3de5f4e5aa088d57f6feeff86e057d1bc0cc6aa7c3082239a59d03b",
+      "display_name": "NSS 9 Afs 109/2018 - 93 (Rozsudek, 23.09.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs109201893-rozsudek--rti6xf3t3irt"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_10_2018_-_48.md": {
+      "sha256": "978d6de89d9c97f6658b1524edaf1d87d44f0284713a0539e5bb9a4d107e2273",
+      "display_name": "NSS 9 Afs 10/2018 - 48 (Rozsudek, 27.06.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs10201848-rozsudek-2-e036l1riitjy"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_113_2018_-_31.md": {
+      "sha256": "cbe8f82bbadcda983f6d663c6a5ab80700cdee78f8cf07f23f212147fd9d9b7b",
+      "display_name": "NSS 9 Afs 113/2018 - 31 (Rozsudek, 05.12.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs113201831-rozsudek--jz2yai7jhakt"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_118_2018_-_32.md": {
+      "sha256": "58421acb2c03d5f8469439067ea4ea2143d552c13121df0afed53436d6ad5a4a",
+      "display_name": "NSS 9 Afs 118/2018 - 32 (Rozsudek, 29.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs118201832-rozsudek--vy8ot4lhvkhm"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_119_2019_-_50.md": {
+      "sha256": "a1b7f8bdf90923145fd55a9fd2fdb390ff1fbe42566dd63d851f25cd22b1da97",
+      "display_name": "NSS 9 Afs 119/2019 - 50 (Rozsudek, 11.07.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs119201950-rozsudek--nnh9w29tlq62"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_134_2019_-_39.md": {
+      "sha256": "fca9335db2d5e6a6809f28a3e8838c175a2b1382037e18a08a5a363b91ecfd6e",
+      "display_name": "NSS 9 Afs 134/2019 - 39 (Rozsudek, 23.05.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs134201939-rozsudek--f2xtmjkauncj"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_137_2016_-_176.md": {
+      "sha256": "72d25be00446260a73d7aca57cc881f21082d0f1d9acbd1c5b6da89351ce311f",
+      "display_name": "NSS 9 Afs 137/2016 - 176 (Rozsudek, 30.05.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs1372016176-rozsudek-0oj8pwll4ild"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_138_2018_-_80.md": {
+      "sha256": "58ca8310240bb65782cf84ae4fb5bb04e86943c635aaab82ae09c59cf50a419d",
+      "display_name": "NSS 9 Afs 138/2018 - 80 (Rozsudek, 05.12.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs138201880-rozsudek--kogac19far5d"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_144_2019_-_32.md": {
+      "sha256": "7c4fdc95fa24c66cc6469e3d39b0afd38d844e1485b4ecfe01f775f18eb75eb9",
+      "display_name": "NSS 9 Afs 144/2019 - 32 (Rozsudek, 25.07.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs144201932-rozsudek--gupgmaswjfjq"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_169_2018_-_35.md": {
+      "sha256": "9105fb7ab5bb3279b0236462ab775618c18b0e7a317d44bb30155f64e28bb1d2",
+      "display_name": "NSS 9 Afs 169/2018 - 35 (Rozsudek, 12.12.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs169201835-rozsudek--hsrpf7hfk2ma"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_169_2019_-_47.md": {
+      "sha256": "4ff2bfc1ba6608da6ecbfd49a4b588c65f3f396137da014d648340915b5745c2",
+      "display_name": "NSS 9 Afs 169/2019 - 47 (Rozsudek, 08.08.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs169201947-rozsudek--t0365vq4s6mc"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_173_2018_-_41.md": {
+      "sha256": "f13426857a751e3f36cb8587adb434dc76cf4189e5cea046366c7d2f0ea246fb",
+      "display_name": "NSS 9 Afs 173/2018 - 41 (Rozsudek, 29.11.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs173201841-rozsudek--jfg12h0s3mo5"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_183_2019_-_63.md": {
+      "sha256": "e882ba8ed50ec9f69bcc5048b8c6d593c38c7fc9861f6f9f4dbb51e727753d0a",
+      "display_name": "NSS 9 Afs 183/2019 - 63 (Rozsudek, 25.06.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs183201963-rozsudek--x6c9gpvfklks"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_197_2018_-_53.md": {
+      "sha256": "129a35fb2a0ea324a8c4e99f0b01a99c155506ed3b2d6b9ca873a333ad7ac0eb",
+      "display_name": "NSS 9 Afs 197/2018 - 53 (Rozsudek, 24.01.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs197201853-rozsudek--xdap1qb512yo"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_218_2019_-_38.md": {
+      "sha256": "7d1c53e8800651e2baafaaf59ab87df9f9cbc577a1de5e00c575591e0377bc21",
+      "display_name": "NSS 9 Afs 218/2019 - 38 (Rozsudek, 01.11.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs218201938-rozsudek--4z1klqxkub13"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_231_2019_-_41.md": {
+      "sha256": "5490701d082aafadc4e94fe45d9e4a0283c5e3e4919b84276f51aa1f5a5962cf",
+      "display_name": "NSS 9 Afs 231/2019 - 41 (Rozsudek, 14.11.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs231201941-rozsudek--g5ov8nl1mqw5"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_233_2019_-_46.md": {
+      "sha256": "32edbcfb550e1d3ba033d9157ab5fd3fee9427d24554fd52112526579078c32f",
+      "display_name": "NSS 9 Afs 233/2019 - 46 (Rozsudek, 04.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs233201946-rozsudek--n392wg5k4yhi"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_239_2018_-_20.md": {
+      "sha256": "c02f525d6b038207cfc97eb43bff7d4fc59164141a4be9e6fe577cf1bda2847c",
+      "display_name": "NSS 9 Afs 239/2018 - 20 (Rozsudek, 29.11.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs239201820-rozsudek--69ppo94qit4n"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_249_2018_-_45.md": {
+      "sha256": "8e66a40f108e1d74e15d075b5258fbcb31d4334dc7090e58ba4578e95540d49c",
+      "display_name": "NSS 9 Afs 249/2018 - 45 (Rozsudek, 28.03.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs249201845-rozsudek--spebylbxs4wq"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_249_2019_-_44.md": {
+      "sha256": "c8f8cdf71e6b5081bd2b81f29412068ca4571ab5c428692261630e0bef782c35",
+      "display_name": "NSS 9 Afs 249/2019 - 44 (Rozsudek, 19.12.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs249201944-rozsudek--f41diq9gj5ue"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_262_2018_-_53.md": {
+      "sha256": "d914e997c2c4506253eb4d6c8ab9646392b2aa287915da0d0dd1120aed49fdb1",
+      "display_name": "NSS 9 Afs 262/2018 - 53 (Rozsudek, 14.11.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs262201853-rozsudek--g0qjq3o3kdjx"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_26_2019_-_27.md": {
+      "sha256": "73621770adb4fafcdee3aa80894e38402fefeb8344e16ffe67b78f7a04a17915",
+      "display_name": "NSS 9 Afs 26/2019 - 27 (Rozsudek, 25.07.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs26201927-rozsudek-2-u6u71j7dnr3w"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_287_2017_-_98.md": {
+      "sha256": "84656c73e57e7c66d7a28f36eecf715e3d94b046b86474128c8daa3e5c7497fe",
+      "display_name": "NSS 9 Afs 287/2017 - 98 (Rozsudek, 30.01.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs287201798-rozsudek--sj0wnbg5gfej"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_298_2017_-_73.md": {
+      "sha256": "4ae6d4bec83733e8c73099f42f2ed9dd5de842ad82d8fe6958205d5b455842d9",
+      "display_name": "NSS 9 Afs 298/2017 - 73 (Rozsudek, 29.01.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs298201773-rozsudek--uerkj4gbxg4m"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_298_2018_-_24.md": {
+      "sha256": "da3ea03ec29b47096e7c5012824b60a265a07480f948b38f696c781fe22caa23",
+      "display_name": "NSS 9 Afs 298/2018 - 24 (Rozsudek, 25.04.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs298201824-rozsudek--yilwb3qcpf34"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_29_2019_-_22.md": {
+      "sha256": "882fb6493b24c0926440a8cd5d9bac7947337714296dbffc9073fe25c5ea173c",
+      "display_name": "NSS 9 Afs 29/2019 - 22 (Rozsudek, 28.02.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs29201922-rozsudek-2-14ke7rhbyqdb"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_2_2018_-_50.md": {
+      "sha256": "cf536d783af8a292e3d416359a0115b5a4ef2f729aa7da337ed9ff2b57bfc0ea",
+      "display_name": "NSS 9 Afs 2/2018 - 50 (Rozsudek, 22.05.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs2201850-rozsudek-22-canzxjxk0ydo"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_301_2017_-_31.md": {
+      "sha256": "1c231f557c081ac7a7e6a3f164aee3f81a7a5ccf0761e4bfca365e88cd4918e4",
+      "display_name": "NSS 9 Afs 301/2017 - 31 (Rozsudek, 18.04.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs301201731-rozsudek--6p8isxz31xpq"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_306_2017_-_139.md": {
+      "sha256": "6e75714a456ac8375d2c9948b8b2854d13e63d877d51ea7ff3037b7168c044af",
+      "display_name": "NSS 9 Afs 306/2017 - 139 (Rozsudek, 26.09.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs3062017139-rozsudek-n4d410g0l6s2"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_33_2019_-_38.md": {
+      "sha256": "230d9d4aba5976d588e78dbc97c9e2190d280cb3ee1d0a5e2336841de273212a",
+      "display_name": "NSS 9 Afs 33/2019 - 38 (Rozsudek, 20.06.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs33201938-rozsudek-2-g2c2dsoj4fcs"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_356_2018_-_50.md": {
+      "sha256": "bb29f94b31ca073a0f42d1564b23c71ae48fb1f4ae45ead5d1c363e567841ceb",
+      "display_name": "NSS 9 Afs 356/2018 - 50 (Rozsudek, 17.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs356201850-rozsudek--9oi1gehuk6rp"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_35_2018_-_41.md": {
+      "sha256": "d80576d1746b7f5efdd2c6f55c74ac2cfcf8e28b04da104d3d12411a3562c260",
+      "display_name": "NSS 9 Afs 35/2018 - 41 (Rozsudek, 18.07.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs35201841-rozsudek-1-qs5qff8d58s6"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_364_2018_-_76.md": {
+      "sha256": "fae26f5ac7d81e2e6d282c00d98e15ac5d1f557365c3ba5df466d06249bb7d70",
+      "display_name": "NSS 9 Afs 364/2018 - 76 (Rozsudek, 10.04.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs364201876-rozsudek--vol3i0gkizch"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_369_2018_-_57.md": {
+      "sha256": "acfffb09959ee51f4c74d6b431bfa8fc625bc51898426f1f94c6f7ad2f4ba154",
+      "display_name": "NSS 9 Afs 369/2018 - 57 (Rozsudek, 17.01.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs369201857-rozsudek--qqdugn0vfcxz"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_383_2018_-_40.md": {
+      "sha256": "56eed2dc16f61e4a083889af44dd161561d8464a1bfbd5d6cd496267a553c667",
+      "display_name": "NSS 9 Afs 383/2018 - 40 (Rozsudek, 20.03.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs383201840-rozsudek--5sob052j3g5o"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_387_2018_-_30.md": {
+      "sha256": "c983e89f40907a89827d008e79c44188d3841057507e78489df6ab4270150018",
+      "display_name": "NSS 9 Afs 387/2018 - 30 (Rozsudek, 25.04.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs387201830-rozsudek--2c0hefot45at"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_392_2017_-_37.md": {
+      "sha256": "5a63072b69b993372a9bd87d075d0ebb63894ac45040cef325aaed08ca3a02f2",
+      "display_name": "NSS 9 Afs 392/2017 - 37 (Rozsudek, 31.01.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs392201737-rozsudek--denyyqgja608"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_394_2018_-_33.md": {
+      "sha256": "6da61862a72989dcf651c0ac809260679ad7df26872055dc54e6116169891000",
+      "display_name": "NSS 9 Afs 394/2018 - 33 (Rozsudek, 20.06.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs394201833-rozsudek--e4bq24i4xxc0"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_396_2018_-_32.md": {
+      "sha256": "34345cc47ee0210a31cde7ef2aa7fb4bf5dcce3d1353c571ef86e4d0d2771b19",
+      "display_name": "NSS 9 Afs 396/2018 - 32 (Rozsudek, 11.07.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs396201832-rozsudek--grm63kqdb1m7"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_3_2018_-_52.md": {
+      "sha256": "6252decbb35a654a0c52fcb82ffcefbb37709f424e3654edd6457ae7efcd7a42",
+      "display_name": "NSS 9 Afs 3/2018 - 52 (Rozsudek, 06.02.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs3201852-rozsudek-06-2n8qjbgype3i"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_406_2018_-_53.md": {
+      "sha256": "8dae53ac9a427432305593381658077f7648c88479cabdd67c95941bb0a931e9",
+      "display_name": "NSS 9 Afs 406/2018 - 53 (Rozsudek, 04.04.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs406201853-rozsudek--knhdt24ft4xw"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_40_2018_-_40.md": {
+      "sha256": "bba7ec3f565436090adeb697d96a699f51cb3e0a3db2e3c381001423411eccfd",
+      "display_name": "NSS 9 Afs 40/2018 - 40 (Rozsudek, 16.05.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs40201840-rozsudek-1-lvbgu2n6cy2m"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_420_2017_-_40.md": {
+      "sha256": "e27d0097aec40839edba2b08619cede9fee18cf245cfbb4ff3773be34d1a1a8d",
+      "display_name": "NSS 9 Afs 420/2017 - 40 (Rozsudek, 28.02.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs420201740-rozsudek--npj1d6wgjn2v"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_431_2017_-_39.md": {
+      "sha256": "d68d692ff9413d00094daf0080df5f4d8b4c8d758d9f66054b383f8ecead43c9",
+      "display_name": "NSS 9 Afs 431/2017 - 39 (Rozsudek, 04.04.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs431201739-rozsudek--cydtjzn4x83g"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_446_2017_-_33.md": {
+      "sha256": "7d44682e20f8bd339863c4a055b3d34d97d37ecd90848cd7dab8cd359e6855ec",
+      "display_name": "NSS 9 Afs 446/2017 - 33 (Rozsudek, 18.04.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs446201733-rozsudek--vi4mmbwewfj3"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_44_2018_-_38.md": {
+      "sha256": "1316b28f4f7f50c0b4a9d68f92b12d4dd233d065f5822450199a4b6af73dadb3",
+      "display_name": "NSS 9 Afs 44/2018 - 38 (Rozsudek, 28.05.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs44201838-rozsudek-2-e1p41g4vnjyx"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_457_2017_-_40.md": {
+      "sha256": "482c805991cfb192d1bfe8fb55f599e914df274be288ca1a26909531b6035dd7",
+      "display_name": "NSS 9 Afs 457/2017 - 40 (Rozsudek, 11.04.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs457201740-rozsudek--l1dcd5e1fjvv"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_46_2018_-_52.md": {
+      "sha256": "cf5cbe1f21cdc972616826b9d554955d30f3b70049ca6bafc939c604593cf79c",
+      "display_name": "NSS 9 Afs 46/2018 - 52 (Rozsudek, 25.07.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs46201852-rozsudek-2-kl4bxnd9hqkw"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_53_2019_-_30.md": {
+      "sha256": "fe973e8cc11131c02f45ceedd3d8355018ee859af262abd7c82e907e0accc632",
+      "display_name": "NSS 9 Afs 53/2019 - 30 (Rozsudek, 29.03.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs53201930-rozsudek-2-usff3bm69odt"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_64_2019_-_52.md": {
+      "sha256": "e9214e88bed8392edf98ac71d5b794f13eb110efc540e48f42a99e9181655e0c",
+      "display_name": "NSS 9 Afs 64/2019 - 52 (Rozsudek, 13.06.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs64201952-rozsudek-1-hsduzthdy7ry"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_67_2018_-_112.md": {
+      "sha256": "346c044756c2a51216fade59c849afb7d1b966ae3d62bf24c0d56598f93f3377",
+      "display_name": "NSS 9 Afs 67/2018 - 112 (Rozsudek, 23.05.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs672018112-rozsudek--e1oq7eb52fw1"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_68_2019_-_66.md": {
+      "sha256": "8b1c52e03a312b31ed249c4268ac2f79de788fe0aa4edabed4def70ccb56e6b0",
+      "display_name": "NSS 9 Afs 68/2019 - 66 (Rozsudek, 18.04.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs68201966-rozsudek-1-2vmdu0b6zl0q"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_69_2019_-_58.md": {
+      "sha256": "ce40200a3a135d0a8d5667f80b220121e510606628b8a7b9000766e31a151bd9",
+      "display_name": "NSS 9 Afs 69/2019 - 58 (Rozsudek, 27.06.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs69201958-rozsudek-2-ykr4n39tgahw"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_71_2018_-_36.md": {
+      "sha256": "ec93f0aa51dbc7d560a3659d98ed64f6716010181843a7522d718b4418ec35c1",
+      "display_name": "NSS 9 Afs 71/2018 - 36 (Rozsudek, 04.10.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs71201836-rozsudek-0-r6brw6hy2gse"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_71_2019_-_32.md": {
+      "sha256": "b91d342b35a36ca07e02ec6b37618838d59e9ff107af164e61decdcbcc413b65",
+      "display_name": "NSS 9 Afs 71/2019 - 32 (Rozsudek, 13.06.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs71201932-rozsudek-1-44bc99ekz3mz"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_77_2018_-_55.md": {
+      "sha256": "f520d1980f838e47f599b76df35d36de0fcaca78608dd969a329d97c869cfe59",
+      "display_name": "NSS 9 Afs 77/2018 - 55 (Rozsudek, 08.08.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs77201855-rozsudek-0-u98wh48ioump"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_80_2018_-_40.md": {
+      "sha256": "eb0e05c75cd2d0c1720f31aa9fe11aaddcbb6ebc387eeaa6ec5d52412a24b726",
+      "display_name": "NSS 9 Afs 80/2018 - 40 (Rozsudek, 25.07.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs80201840-rozsudek-2-3emea46ddpvb"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_81_2018_-_53.md": {
+      "sha256": "b1fa4fd192dd33dbd1011afdef616806380ff00d19d6b1ffc46343100a784b5b",
+      "display_name": "NSS 9 Afs 81/2018 - 53 (Rozsudek, 26.09.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs81201853-rozsudek-2-2llbldc1hzyi"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_82_2019_-_42.md": {
+      "sha256": "c48e2e287e62efa289e24fcafd827bf0529bc907396f9dae2db4da236e673646",
+      "display_name": "NSS 9 Afs 82/2019 - 42 (Rozsudek, 27.06.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs82201942-rozsudek-2-u7co6e1rj4uz"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_87_2018_-_38.md": {
+      "sha256": "81be0104ef3c782d9acf9a2c7c9f50f720df3888824bf71a710713be0dd8e217",
+      "display_name": "NSS 9 Afs 87/2018 - 38 (Rozsudek, 19.12.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs87201838-rozsudek-1-wplvkcppshrk"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_88_2018_-_27.md": {
+      "sha256": "20fa1ea558da8e33f6deaee3b07b9f77b5766c13aba6c5df7b0aca68421ad63e",
+      "display_name": "NSS 9 Afs 88/2018 - 27 (Rozsudek, 22.08.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs88201827-rozsudek-2-oxk9fbz8u7ay"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_8_2018_-_49.md": {
+      "sha256": "cfc8434634b762c28baa7def3686f1cb6fc983f414debcb445492b6ac9763f15",
+      "display_name": "NSS 9 Afs 8/2018 - 49 (Rozsudek, 20.03.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs8201849-rozsudek-20-cvz87vtnjy8h"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_96_2019_-_35.md": {
+      "sha256": "d1a3cbb37668cf9cd707821582c24d268739f19bb64a54e6ee5cee15c5eb1c07",
+      "display_name": "NSS 9 Afs 96/2019 - 35 (Rozsudek, 23.05.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs96201935-rozsudek-2-jhua423zdpzb"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_99_2018_-_112.md": {
+      "sha256": "ca99fbfd252fd55c0c2485d04943e7c7a33fad2a7de1f10d309dec8bb83faa7c",
+      "display_name": "NSS 9 Afs 99/2018 - 112 (Rozsudek, 04.09.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs992018112-rozsudek--u41mvtth3w81"
+    },
+    "judikatura/Afs/2019/NSS_9_Afs_9_2019_-_53.md": {
+      "sha256": "ef9c6e21c4a186402a6d0063a077ac8e70b20d010fe226c9ced5916a55bf3d69",
+      "display_name": "NSS 9 Afs 9/2019 - 53 (Rozsudek, 16.05.2019)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs9201953-rozsudek-16-q6h2lixfic9e"
+    },
+    "judikatura/Afs/2020/NSS_10_Afs_270_2019_-_52.md": {
+      "sha256": "e7000da0a38ef9b996dfd2d07668e3e52a38786413dc4e8dd011f4d1f4aae2fc",
+      "display_name": "NSS 10 Afs 270/2019 - 52 (Rozsudek, 29.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-10afs270201952-rozsudek-3kqlnzr8yliq"
+    },
+    "judikatura/Afs/2020/NSS_10_Afs_416_2019_-_27.md": {
+      "sha256": "2bdaa5dcf013489d278d606a7320066e37591f318994761c0947ec336c3fae34",
+      "display_name": "NSS 10 Afs 416/2019 - 27 (Rozsudek, 06.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-10afs416201927-rozsudek-rspm2ejllnlf"
+    },
+    "judikatura/Afs/2020/NSS_2_Afs_167_2018_-_38.md": {
+      "sha256": "6f6f56181520c57e735791977c30bf1fd6b95565dff4cec84ecec617b8e47081",
+      "display_name": "NSS 2 Afs 167/2018 - 38 (Rozsudek, 11.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-2afs167201838-rozsudek--q4l9uj3psrb2"
+    },
+    "judikatura/Afs/2020/NSS_2_Afs_430_2018_-_37.md": {
+      "sha256": "155d45030ed75ee128dcbcbe64b62284efc8349a7ee5c0781d1a679d89ac3ac0",
+      "display_name": "NSS 2 Afs 430/2018 - 37 (Rozsudek, 29.07.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-2afs430201837-rozsudek--c0s8x5s5yf0g"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_141_2019_-_29.md": {
+      "sha256": "513b0dd84cc940de7d07003ff07ab14295f2107187e9ae03867ff6d25dca697e",
+      "display_name": "NSS 4 Afs 141/2019 - 29 (Rozsudek, 10.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs141201929-rozsudek--crx77aobf3rb"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_358_2019_-_24.md": {
+      "sha256": "2f9e2aaaa4ce52157e5b0fde10705e49aaaeb812226a729c128cc5aa666357e8",
+      "display_name": "NSS 4 Afs 358/2019 - 24 (Rozsudek, 20.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs358201924-rozsudek--vibq7e4xslll"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_366_2019_-_51.md": {
+      "sha256": "a97d4573d9411b173161301ea6e516ef2ef0b4adda1b33d6dfea87caf6313890",
+      "display_name": "NSS 4 Afs 366/2019 - 51 (Rozsudek, 15.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs366201951-rozsudek--5qtnovxhh0je"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_375_2019_-_21.md": {
+      "sha256": "d983d7dfe0cc52dd8aaf2db593bc3284a3c996479542f7e36d6cc5321f8dc559",
+      "display_name": "NSS 4 Afs 375/2019 - 21 (Rozsudek, 17.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs375201921-rozsudek--vuu7eunezdun"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_381_2019_-_41.md": {
+      "sha256": "61b308e6724d9653c3bbde8db020c7c4b7e00da7775525c95243bf84216cf300",
+      "display_name": "NSS 4 Afs 381/2019 - 41 (Rozsudek, 26.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs381201941-rozsudek--9q2wka0a5qdp"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_408_2018_-_69.md": {
+      "sha256": "2a9bc2a6072263e63f0528d48376556e0ad1bfebb91842adefcd90cdc27bf68a",
+      "display_name": "NSS 4 Afs 408/2018 - 69 (Rozsudek, 31.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs408201869-rozsudek--hraznmv32eql"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_408_2019_-_33.md": {
+      "sha256": "0bcbe821e7791edf3ff06bef9bf3ed7ba04a3e6e22253922f87d05d4409aaac8",
+      "display_name": "NSS 4 Afs 408/2019 - 33 (Rozsudek, 07.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs408201933-rozsudek--vp1mz6geoxsc"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_410_2018_-_40.md": {
+      "sha256": "f25e35a7078c89cb2894a8f72eaf1f717d6e75fb3b719c4ce7440eb6e13f4d0b",
+      "display_name": "NSS 4 Afs 410/2018 - 40 (Rozsudek, 28.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs410201840-rozsudek--uen3iq7tkdua"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_421_2019_-_34.md": {
+      "sha256": "f6c9743b89a62e11ba49ad29ca5f07cc5836cb1c1ec19abcc8d131de792778ce",
+      "display_name": "NSS 4 Afs 421/2019 - 34 (Rozsudek, 14.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs421201934-rozsudek--xl3cya890gsl"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_429_2019_-_65.md": {
+      "sha256": "c4aadf1620db013bdc3cff6fd2735e497f3f600e0dfaa9dcba1f7a4d8ee9ca0e",
+      "display_name": "NSS 4 Afs 429/2019 - 65 (Rozsudek, 27.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs429201965-rozsudek--6r8f56w3yxiz"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_44_2018_-_35.md": {
+      "sha256": "d848dacef0c5821434c336161826c2cafbc3d353ab0cdbb20f8761b5d868dd4a",
+      "display_name": "NSS 4 Afs 44/2018 - 35 (Rozsudek, 31.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs44201835-rozsudek-3-vysbbh6wnevj"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_459_2019_-_68.md": {
+      "sha256": "affbf8dabfe4ea323da0d48b891f77fee7a3c178119ee3c283f8b18350a6e6fe",
+      "display_name": "NSS 4 Afs 459/2019 - 68 (Rozsudek, 25.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs459201968-rozsudek--ws97orpd3ltk"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_460_2019_-_67.md": {
+      "sha256": "763612dfc552751d6cf2314eb58e3c76f1d212aff346cc29e984c71720552d5f",
+      "display_name": "NSS 4 Afs 460/2019 - 67 (Rozsudek, 25.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs460201967-rozsudek--le0tztqn81en"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_468_2019_-_37.md": {
+      "sha256": "5639344056a25fbff8fe0bb976beb9e88cf0e9841018493192282d5835d63328",
+      "display_name": "NSS 4 Afs 468/2019 - 37 (Rozsudek, 23.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs468201937-rozsudek--9up38pio3put"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_46_2019_-_58.md": {
+      "sha256": "c6e4e4d71dc676c55e7ef0fc998eb8349e10ea0eee04a95d8fafeb56bb59f8b9",
+      "display_name": "NSS 4 Afs 46/2019 - 58 (Rozsudek, 29.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs46201958-rozsudek-2-awtp7xykjm9n"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_480_2019_-_39.md": {
+      "sha256": "51af9e0dbd8a1a28e4dbbc3e80695db88813c1cda7e1bff715fa15ee8d6713a7",
+      "display_name": "NSS 4 Afs 480/2019 - 39 (Rozsudek, 24.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs480201939-rozsudek--npga660ylla1"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_48_2019_-_39.md": {
+      "sha256": "8354bd9e7ee25816bf90194ce2c950e74661c74306fe1e5b7a6ce94d4ddc3e6b",
+      "display_name": "NSS 4 Afs 48/2019 - 39 (Rozsudek, 25.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs48201939-rozsudek-2-9xlfwj0r0v23"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_61_2020_-_37.md": {
+      "sha256": "47f7a7629f62d75f183115a150b3723251eb7c8e6c11299d6a8355484b043bae",
+      "display_name": "NSS 4 Afs 61/2020 - 37 (Rozsudek, 24.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs61202037-rozsudek-2-6v85kneau9zr"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_7_2020_-_28.md": {
+      "sha256": "f208607f137c34eb4beb48633127868f7d5d76e412f0c3b94b31e72ef80eeab9",
+      "display_name": "NSS 4 Afs 7/2020 - 28 (Rozsudek, 15.07.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs7202028-rozsudek-15-9i3jud39pw3r"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_82_2019_-_61.md": {
+      "sha256": "6293774dd3abacb3dfc55777483d5347673e0517b4bc28a8160bf5f83a9349fb",
+      "display_name": "NSS 4 Afs 82/2019 - 61 (Rozsudek, 25.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs82201961-rozsudek-2-jjkyotd5rg9j"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_86_2020_-_49.md": {
+      "sha256": "ff0298d39423fd94cc95a51881020864abf7ce5c8fe719f24e37da86389402ad",
+      "display_name": "NSS 4 Afs 86/2020 - 49 (Rozsudek, 28.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs86202049-rozsudek-2-sg41etaoaw4m"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_89_2020_-_44.md": {
+      "sha256": "801adf72687b311cfdd252574b69747567760201db67834268588bd0f6f6a8bc",
+      "display_name": "NSS 4 Afs 89/2020 - 44 (Rozsudek, 24.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs89202044-rozsudek-2-8e1x5kmi8agf"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_90_2020_-_39.md": {
+      "sha256": "c28f1dd09eff08121aa123f338e1f821e8f4542b796481fc535459517b27a0be",
+      "display_name": "NSS 4 Afs 90/2020 - 39 (Rozsudek, 17.07.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs90202039-rozsudek-1-ygeshub3lmgf"
+    },
+    "judikatura/Afs/2020/NSS_4_Afs_92_2020_-_42.md": {
+      "sha256": "2808a5793cc4d9566f1eb99779d9524a105b224e658762776bb2e71e9af49507",
+      "display_name": "NSS 4 Afs 92/2020 - 42 (Rozsudek, 28.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-4afs92202042-rozsudek-2-rpzobw8v6cys"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_100_2019_-_55.md": {
+      "sha256": "a21c8b56642f69fed635bc692e589e0a5845e53708b4fa5944c7c5ea42364770",
+      "display_name": "NSS 5 Afs 100/2019 - 55 (Rozsudek, 10.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs100201955-rozsudek--2tc7u1cvn0sp"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_111_2019_-_42.md": {
+      "sha256": "7767ea040656280406a56a1bed65382cccbb4ae392eda3374ceb6124bdcf73a6",
+      "display_name": "NSS 5 Afs 111/2019 - 42 (Rozsudek, 06.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs111201942-rozsudek--w9fvhehuq9bi"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_114_2019_-_28.md": {
+      "sha256": "ea6904f7036c6383129db2159785088675b298471e4cb34ebba00cc80173f4fa",
+      "display_name": "NSS 5 Afs 114/2019 - 28 (Rozsudek, 12.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs114201928-rozsudek--p8uxzuk9vtt9"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_11_2019_-_33.md": {
+      "sha256": "d39f0f9bded5885438b01b1adec8a64181a04f47db2a298dcd5e92a8d1eb0137",
+      "display_name": "NSS 5 Afs 11/2019 - 33 (Rozsudek, 06.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs11201933-rozsudek-0-njf5b4lgi65g"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_126_2019_-_38.md": {
+      "sha256": "daa7ef85833e4e1b6a2372f83af372a57b3eaa2f7ced961d0ae0b057f454717c",
+      "display_name": "NSS 5 Afs 126/2019 - 38 (Rozsudek, 18.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs126201938-rozsudek--r009jqz3ikqq"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_12_2018_-_23.md": {
+      "sha256": "c749fc19afa67e91b462f9a57fc28fd656867f25e58c1a4f6475daff5aeb2a09",
+      "display_name": "NSS 5 Afs 12/2018 - 23 (Rozsudek, 30.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs12201823-rozsudek-3-7stm4qnhxwhr"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_134_2019_-_51.md": {
+      "sha256": "c3b3a59179c4aea5e3a9d78e9c4f7e8790e6369fc62466d1de31bfdb64d966a5",
+      "display_name": "NSS 5 Afs 134/2019 - 51 (Rozsudek, 12.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs134201951-rozsudek--enh6k3jn6j4i"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_138_2017_-_79.md": {
+      "sha256": "5051f8dca575b7128d91f8331d1d9e50e4bb2a372e9b093ac475299ee9ed48e8",
+      "display_name": "NSS 5 Afs 138/2017 - 79 (Rozsudek, 13.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs138201779-rozsudek--ygg8ymah38bu"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_142_2019_-_39.md": {
+      "sha256": "044e8a339e051775186c5821e9826c2050dd9815e4c14bcedd8a8178a89dcf82",
+      "display_name": "NSS 5 Afs 142/2019 - 39 (Rozsudek, 30.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs142201939-rozsudek--hj5b467b6c5x"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_144_2019_-_17.md": {
+      "sha256": "fb8e25afe6381ec95608ba7d75987ff36a1a55775682472cefcd50501ed4f243",
+      "display_name": "NSS 5 Afs 144/2019 - 17 (Rozsudek, 12.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs144201917-rozsudek--r4yejrk586yz"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_153_2018_-_115.md": {
+      "sha256": "f255881ff7ce3b2b2bb2174acbe7c038ec1a5b71d524d05c058a7cfccefa2855",
+      "display_name": "NSS 5 Afs 153/2018 - 115 (Rozsudek, 07.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs1532018115-rozsudek-rmsje4pj6rsp"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_155_2019_-_40.md": {
+      "sha256": "3a13b097d9c46cd7132f4d40204f159101029a2719dcc33f09ae32f5e5162780",
+      "display_name": "NSS 5 Afs 155/2019 - 40 (Rozsudek, 30.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs155201940-rozsudek--90k8snw4cka4"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_16_2020_-_46.md": {
+      "sha256": "5b27d5198200c315575d94701534105872061ff0725e6f4e3c6e04c7637e712b",
+      "display_name": "NSS 5 Afs 16/2020 - 46 (Rozsudek, 28.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs16202046-rozsudek-2-rav1hfsfv94j"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_173_2017_-_38.md": {
+      "sha256": "3b8d53f31c724015ea0f1fb182f3843d12501ad833d7bd07ddcfc01c2f4a163a",
+      "display_name": "NSS 5 Afs 173/2017 - 38 (Rozsudek, 27.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs173201738-rozsudek--snkzts68l7e8"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_174_2019_-_41.md": {
+      "sha256": "54ddd4d871e3fa4afa9bc591c06ede9b217497e6f8e782a028c393066126dc6d",
+      "display_name": "NSS 5 Afs 174/2019 - 41 (Rozsudek, 06.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs174201941-rozsudek--41oakm9klwtq"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_181_2017_-_37.md": {
+      "sha256": "fd18a8d2c501825bfb0bad24ad48b3dd2378a6be709c22adbf24067c6baac649",
+      "display_name": "NSS 5 Afs 181/2017 - 37 (Rozsudek, 13.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs181201737-rozsudek--j66nqs4yu7hj"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_189_2019_-_37.md": {
+      "sha256": "c134f39cd46875b4fa328e659783236bc8eba9110f396cc3b36e3378fe7bb0e7",
+      "display_name": "NSS 5 Afs 189/2019 - 37 (Rozsudek, 12.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs189201937-rozsudek--6hcrtizia1js"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_190_2018_-_31.md": {
+      "sha256": "7b95399bc44813a60514c5787db2534bd8f8511d0f0ae6fb9aae33d3cabc0dc1",
+      "display_name": "NSS 5 Afs 190/2018 - 31 (Rozsudek, 27.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs190201831-rozsudek--ku05fctb2g0z"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_191_2019_-_32.md": {
+      "sha256": "38c4514cc9eb984e99745d3ea465e07c7454154abffd7be34e983807ac868fbf",
+      "display_name": "NSS 5 Afs 191/2019 - 32 (Rozsudek, 18.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs191201932-rozsudek--anmzf0n1pvjq"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_192_2019_-_29.md": {
+      "sha256": "c4e78430f7c59724167074d1a191ce80a7bbc886eb807b958dbebafa1811895e",
+      "display_name": "NSS 5 Afs 192/2019 - 29 (Rozsudek, 18.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs192201929-rozsudek--tlbzg03025je"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_197_2019_-_58.md": {
+      "sha256": "696d8d4ca196be19c4716950192e29ab02bf20390d3d7f0ca0d6a00b400bc224",
+      "display_name": "NSS 5 Afs 197/2019 - 58 (Rozsudek, 03.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs197201958-rozsudek--dva8kwgd96yg"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_201_2018_-_37.md": {
+      "sha256": "46f8b09906996cbb5320c40900f2b3b734258ab93abb5eb250a953cb5e7e551a",
+      "display_name": "NSS 5 Afs 201/2018 - 37 (Rozsudek, 21.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs201201837-rozsudek--9kopqqg0qdvl"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_219_2018_-_49.md": {
+      "sha256": "bbdaf6a1bc3f3537b0d1038f49acd840a1424210cfe1b352280bb278ce457dc1",
+      "display_name": "NSS 5 Afs 219/2018 - 49 (Rozsudek, 30.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs219201849-rozsudek--8b5n1in04qoo"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_221_2019_-_37.md": {
+      "sha256": "b520e30d4f06223eb924d65e999c90827f29c266f58260bd889b8c413207e5fc",
+      "display_name": "NSS 5 Afs 221/2019 - 37 (Rozsudek, 13.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs221201937-rozsudek--zdq5o9a5wigb"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_22_2020_-_22.md": {
+      "sha256": "142504dab873bcb50d7d29137c23045b429d8377ed96448ace708eae51119a64",
+      "display_name": "NSS 5 Afs 22/2020 - 22 (Rozsudek, 19.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs22202022-rozsudek-1-4g81gb2fweqf"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_237_2018_-_41.md": {
+      "sha256": "d7b69b435f5065309644c66d230c569f7753641f013a671e0469993387353808",
+      "display_name": "NSS 5 Afs 237/2018 - 41 (Rozsudek, 23.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs237201841-rozsudek--p5t41e1ciipu"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_242_2019_-_31.md": {
+      "sha256": "750e5b84cbcde9169103e12a865bbb19294f76e1b2d06d94697f75383d7a23cf",
+      "display_name": "NSS 5 Afs 242/2019 - 31 (Rozsudek, 29.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs242201931-rozsudek--51ujvo6j093d"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_245_2019_-_28.md": {
+      "sha256": "d8987a30c90df39370174ae1f54a0a56be7e8c2220a4fd8abe0d72346e2eb0d1",
+      "display_name": "NSS 5 Afs 245/2019 - 28 (Rozsudek, 31.07.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs245201928-rozsudek--l7seaewqi6cf"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_260_2019_-_30.md": {
+      "sha256": "5b723d71838f00afceb2f64bd6784072bbea6047c7e8e1a21a57aac93b334d03",
+      "display_name": "NSS 5 Afs 260/2019 - 30 (Rozsudek, 18.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs260201930-rozsudek--gvpov35q25kd"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_266_2019_-_26.md": {
+      "sha256": "d60f65cb1a1dc899e7b77cb45c7b29081a4a8f659b057f1e811fd6fde0f1f03b",
+      "display_name": "NSS 5 Afs 266/2019 - 26 (Rozsudek, 28.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs266201926-rozsudek--0oseqcy8esba"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_285_2019_-_21.md": {
+      "sha256": "003064936f45422bd7fb2796bc041320b20d78f2a20250512eb1dec1fbf509bb",
+      "display_name": "NSS 5 Afs 285/2019 - 21 (Rozsudek, 04.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs285201921-rozsudek--l5r1ubxygvm8"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_294_2019_-_34.md": {
+      "sha256": "4f1690c558f89dece75da8dee5cbcaef9828a93c89c5c1a91592aaf3dbcfec96",
+      "display_name": "NSS 5 Afs 294/2019 - 34 (Rozsudek, 06.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs294201934-rozsudek--e1x2l0a6u61v"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_295_2019_-_44.md": {
+      "sha256": "c969cd18c1dc7aef1d3eac8c4f7a754b9f58e3fd1520b1148c605e0b8c5280ef",
+      "display_name": "NSS 5 Afs 295/2019 - 44 (Rozsudek, 17.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs295201944-rozsudek--siwljrp5y5jx"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_323_2019_-_27.md": {
+      "sha256": "7f0aa817f6fa38ce44cf39d29de8590f1b6f73258846fff31c9c75ccb587434c",
+      "display_name": "NSS 5 Afs 323/2019 - 27 (Rozsudek, 30.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs323201927-rozsudek--3wu6ls8p9ia1"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_344_2019_-_30.md": {
+      "sha256": "e941e6b7a750608db1866e4990e5486d51bf23cff90965baef293ffe2424c68a",
+      "display_name": "NSS 5 Afs 344/2019 - 30 (Rozsudek, 06.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs344201930-rozsudek--chthxu958m2w"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_347_2018_-_24.md": {
+      "sha256": "6779a1090ca7cac596aa648290f888ed1366c167288b51a1f9ecb3590cb6906c",
+      "display_name": "NSS 5 Afs 347/2018 - 24 (Rozsudek, 30.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs347201824-rozsudek--txmiae7nq6vk"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_353_2018_-_30.md": {
+      "sha256": "0fa9397095c8f2f62c89070cfa1e76a0612ac70fe7294f672c52151cf8acaaaf",
+      "display_name": "NSS 5 Afs 353/2018 - 30 (Rozsudek, 30.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs353201830-rozsudek--dq4gvim845j5"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_397_2019_-_26.md": {
+      "sha256": "940fa738b8179cc4c9f07b2e67182cf98e327163bb236fc202821870ed8062b5",
+      "display_name": "NSS 5 Afs 397/2019 - 26 (Rozsudek, 23.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs397201926-rozsudek--bgihtly4mg8v"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_406_2019_-_24.md": {
+      "sha256": "3bad8cfa7896022f5a2f9b5b213d66f418ee0e666c5a9d895baee4205f3053d2",
+      "display_name": "NSS 5 Afs 406/2019 - 24 (Rozsudek, 09.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs406201924-rozsudek--j2rawm965r5s"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_408_2019_-_32.md": {
+      "sha256": "d650a32fce984e47669153ae76f2342f6572134d0ee335a41e97f23253ddfc04",
+      "display_name": "NSS 5 Afs 408/2019 - 32 (Rozsudek, 20.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs408201932-rozsudek--6hlykkzz79nx"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_436_2019_-_56.md": {
+      "sha256": "f8ef061a08edde49eb28c4526816b444d734e82c9535f77425385463353b13da",
+      "display_name": "NSS 5 Afs 436/2019 - 56 (Rozsudek, 04.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs436201956-rozsudek--saat3sjmaxjb"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_446_2019_-_58.md": {
+      "sha256": "6c74829a1f63b7ebc457193a344f2a6eaec57f13ea350cd216c7d2b6c44b251a",
+      "display_name": "NSS 5 Afs 446/2019 - 58 (Rozsudek, 18.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs446201958-rozsudek--g43gxfsua4nt"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_453_2019_-_23.md": {
+      "sha256": "ed69a3be36c789fbcc2fd9e37956167210d316bdac9f2e8a24b22148f8efa5b8",
+      "display_name": "NSS 5 Afs 453/2019 - 23 (Rozsudek, 06.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs453201923-rozsudek--7hsn41971aeg"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_468_2019_-_65.md": {
+      "sha256": "769fd4e64e671a3c2d1c9f5a1560352e87b4969ace13ba42a9a6ed30ecaa2d4f",
+      "display_name": "NSS 5 Afs 468/2019 - 65 (Rozsudek, 04.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs468201965-rozsudek--76owt2e9hist"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_470_2019_-_33.md": {
+      "sha256": "d37c7e564da3ae7f72025ff8edef2d134ffe38b28c6510695a7b564082ede8f1",
+      "display_name": "NSS 5 Afs 470/2019 - 33 (Rozsudek, 29.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs470201933-rozsudek--d96skwcl5204"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_471_2019_-_34.md": {
+      "sha256": "c5da15ba3674ba51aa211505de00121726a73880c99b76fb41c05763bb1a3353",
+      "display_name": "NSS 5 Afs 471/2019 - 34 (Rozsudek, 23.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs471201934-rozsudek--sm9lg42gupk0"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_56_2020_-_39.md": {
+      "sha256": "cdc790100228a69671a64f8fd2b5f6f7a96e7ec6747454a1b46e26282dbd8c3d",
+      "display_name": "NSS 5 Afs 56/2020 - 39 (Rozsudek, 14.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs56202039-rozsudek-1-juo2q7btk4m4"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_71_2018_-_44.md": {
+      "sha256": "d8a4459fb8068664992a1992f01830460d9862f8fd808bb6035503be8a0a2d3d",
+      "display_name": "NSS 5 Afs 71/2018 - 44 (Rozsudek, 11.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs71201844-rozsudek-1-d7qxfvlnzrls"
+    },
+    "judikatura/Afs/2020/NSS_5_Afs_83_2018_-_45.md": {
+      "sha256": "4f8020576c36320a5545a74835995b2cd776f609159c6d5da717284ee29598a9",
+      "display_name": "NSS 5 Afs 83/2018 - 45 (Rozsudek, 09.07.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-5afs83201845-rozsudek-0-x2zh0mnvq83h"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_107_2020_-_31.md": {
+      "sha256": "8b1f6511f31b1271278d3baa7169df73da68c69e6ca4d1a410b448e81f0b1d5d",
+      "display_name": "NSS 6 Afs 107/2020 - 31 (Rozsudek, 10.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs107202031-rozsudek--3liwt42nwhhk"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_125_2020_-_38.md": {
+      "sha256": "61c953429e3b506d4eb01c1931686f5c38ea7ddf801b11c9907c200ca8c8980a",
+      "display_name": "NSS 6 Afs 125/2020 - 38 (Rozsudek, 13.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs125202038-rozsudek--gt8prgu3yq3y"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_129_2019_-_55.md": {
+      "sha256": "0008042d01602dc8352717020ad5386b2c5bf2f3e7a61c84e47f82114efbf85d",
+      "display_name": "NSS 6 Afs 129/2019 - 55 (Rozsudek, 07.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs129201955-rozsudek--y42nizjnu7c9"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_130_2020_-_32.md": {
+      "sha256": "37faf15731af8fe46ee1d4c631857bb64f9d3bbabc08d676f3a76f4b6a0ab1f2",
+      "display_name": "NSS 6 Afs 130/2020 - 32 (Rozsudek, 11.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs130202032-rozsudek--ukngnqn516nd"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_154_2020_-_47.md": {
+      "sha256": "b6e3de64834f2e0d0e98cbcfd0ff43e1be857f17badf4dbd89a43a86f98f4cce",
+      "display_name": "NSS 6 Afs 154/2020 - 47 (Rozsudek, 16.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs154202047-rozsudek--lf2vjefb9cwa"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_15_2020_-_29.md": {
+      "sha256": "8f71da4ba8252a604e7e55a9c6a46c902190eaca1ccd3b6c1cbed3106d731767",
+      "display_name": "NSS 6 Afs 15/2020 - 29 (Rozsudek, 18.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs15202029-rozsudek-1-8pgt06lz0b46"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_160_2020_-_45.md": {
+      "sha256": "0819961371e7a2fc4363b017ab2e164d8e3ecb29e4fbd8c4f45c7b35622e9256",
+      "display_name": "NSS 6 Afs 160/2020 - 45 (Rozsudek, 16.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs160202045-rozsudek--ggbnna3k4r4n"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_163_2020_-_29.md": {
+      "sha256": "eecb012ce76b6c89b8f71f2edded4b1e0783a06dde57027d3b61fba0c5b89327",
+      "display_name": "NSS 6 Afs 163/2020 - 29 (Rozsudek, 16.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs163202029-rozsudek--qe8m2zxx8vm6"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_176_2019_-_31.md": {
+      "sha256": "54fbd54ce21682adf91c1d8df252322282a38144494683f7e4fece32340c1b29",
+      "display_name": "NSS 6 Afs 176/2019 - 31 (Rozsudek, 09.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs176201931-rozsudek--i38akdy2tbsn"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_177_2019_-_30.md": {
+      "sha256": "04437923d87ef94a85ad66bed977ac5b8b29d970c3817328d4a37d2f816670ae",
+      "display_name": "NSS 6 Afs 177/2019 - 30 (Rozsudek, 26.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs177201930-rozsudek--3ou4asdhi6h0"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_179_2019_-_26.md": {
+      "sha256": "ef49e93a9f7059fcce0bc92a1b2ceff89354d273388ec0f24d33bcd680726535",
+      "display_name": "NSS 6 Afs 179/2019 - 26 (Rozsudek, 16.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs179201926-rozsudek--7xou176cjuxs"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_186_2020_-_32.md": {
+      "sha256": "1f808eebccc81432f4f9ee615e03678f13000e652dbdefb389310ad40c09c7d2",
+      "display_name": "NSS 6 Afs 186/2020 - 32 (Rozsudek, 24.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs186202032-rozsudek--dtg9l4nctuq6"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_188_2020_-_40.md": {
+      "sha256": "e9db2e69616b25759c57acd844215d114f025db959ba0172b4a249a8d126a357",
+      "display_name": "NSS 6 Afs 188/2020 - 40 (Rozsudek, 23.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs188202040-rozsudek--f8idlbp4lyyf"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_194_2020_-_51.md": {
+      "sha256": "e37f95c997d5a043d15100164fa0878eb748480c029159a0758f9809e254c2b1",
+      "display_name": "NSS 6 Afs 194/2020 - 51 (Rozsudek, 10.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs194202051-rozsudek--caipx6mh917x"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_200_2020_-_33.md": {
+      "sha256": "bf2ab7247c4849f8f9a185d990b1b18c06159415047979919eeb3e8b3ebe87c6",
+      "display_name": "NSS 6 Afs 200/2020 - 33 (Rozsudek, 15.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs200202033-rozsudek--89pvaznvmlv0"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_205_2019_-_39.md": {
+      "sha256": "92e5b15e29931ce78666aec67c976e86753f10b320a7cdf0d95af8cde68ddce9",
+      "display_name": "NSS 6 Afs 205/2019 - 39 (Rozsudek, 20.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs205201939-rozsudek--44x8987jk5qv"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_205_2020_-_32.md": {
+      "sha256": "8f33378afe27c5e86fccebc60d471e6e1921e0161624e71761f349ba0ad8f01c",
+      "display_name": "NSS 6 Afs 205/2020 - 32 (Rozsudek, 16.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs205202032-rozsudek--o184a6ac9bm0"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_206_2020_-_37.md": {
+      "sha256": "731022b29602c998f9337668b75403d15c733781351abf1927bdd8513d5a0966",
+      "display_name": "NSS 6 Afs 206/2020 - 37 (Rozsudek, 25.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs206202037-rozsudek--iagqy95hxilk"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_207_2020_-_37.md": {
+      "sha256": "5c6f2af1ace4ebf031d8ed36b11214027e3b2e817f1765e5db07ef8f97e7964d",
+      "display_name": "NSS 6 Afs 207/2020 - 37 (Rozsudek, 09.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs207202037-rozsudek--jm8wnuho1xsm"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_231_2020_-_44.md": {
+      "sha256": "4a0fcb6edd4ffb44bd298fb3b3fbe3420203afa5aec4bb3ea1fa342c365028fd",
+      "display_name": "NSS 6 Afs 231/2020 - 44 (Rozsudek, 26.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs231202044-rozsudek--x46d1gfhrwrx"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_237_2019_-_29.md": {
+      "sha256": "90d6da338331c2dd0215e23c48fb03a8cc6c051f16fc184dffa327e3c3da64c0",
+      "display_name": "NSS 6 Afs 237/2019 - 29 (Rozsudek, 20.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs237201929-rozsudek--voapqrl4pe0l"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_248_2019_-_34.md": {
+      "sha256": "3152e613646336c226a38cb657c3602bebb27581e392ab3f6958824a86ed9605",
+      "display_name": "NSS 6 Afs 248/2019 - 34 (Rozsudek, 27.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs248201934-rozsudek--lyllbt1iat4q"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_254_2019_-_37.md": {
+      "sha256": "58425b9b1b8b9f2ed6f86151b8785ec84b91d4187da15d779b8ec2f489cc1f55",
+      "display_name": "NSS 6 Afs 254/2019 - 37 (Rozsudek, 16.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs254201937-rozsudek--k4v2msljbpd0"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_264_2019_-_34.md": {
+      "sha256": "b164c5b570f2268d3200a3bdb8d2385d65c2f4b03866b04f4d0d29c9ee8a9028",
+      "display_name": "NSS 6 Afs 264/2019 - 34 (Rozsudek, 30.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs264201934-rozsudek--nbu488q32mts"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_37_2018_-_40.md": {
+      "sha256": "11ffab6bb689263c4b2228f8f30e94780a68d20363f861f65f6202a0a8503358",
+      "display_name": "NSS 6 Afs 37/2018 - 40 (Rozsudek, 13.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs37201840-rozsudek-1-dzevnoxyjupw"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_47_2018_-_139.md": {
+      "sha256": "2ef6e55b0b69a80d791b20404b375ced18f16d0b4a6e0c1e39ba6568133b7c23",
+      "display_name": "NSS 6 Afs 47/2018 - 139 (Rozsudek, 17.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs472018139-rozsudek--0adyym3rk19n"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_56_2020_-_38.md": {
+      "sha256": "f4b714b4eb4addf4672e9fc0fbe2d60f5adb532fd37aeb736c91af457e1184fa",
+      "display_name": "NSS 6 Afs 56/2020 - 38 (Rozsudek, 25.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs56202038-rozsudek-2-g7deax7dcx8o"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_61_2020_-_41.md": {
+      "sha256": "a6d7c7e62e49c80476aae3120cbcc125c227c972575f2cc327957393ed34a750",
+      "display_name": "NSS 6 Afs 61/2020 - 41 (Rozsudek, 13.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs61202041-rozsudek-1-5zgn7h9yjig7"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_7_2020_-_52.md": {
+      "sha256": "7d7dddcf89e3c87ed4fe9601f69adff5a01e53880e12f51bf1cd9bf468ff634d",
+      "display_name": "NSS 6 Afs 7/2020 - 52 (Rozsudek, 13.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs7202052-rozsudek-13-5wedg4vxxf3g"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_83_2020_-_32.md": {
+      "sha256": "57ac0c2dd430ac4d36c81a0a3ddb79fa580bfa9afd458a1ae958b56e721bc33f",
+      "display_name": "NSS 6 Afs 83/2020 - 32 (Rozsudek, 24.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs83202032-rozsudek-2-vt31a9jipch6"
+    },
+    "judikatura/Afs/2020/NSS_6_Afs_96_2020_-_38.md": {
+      "sha256": "c44257061237d13c650e5eebeb269efb6e443702da8d970387c9c5e41c8533b3",
+      "display_name": "NSS 6 Afs 96/2020 - 38 (Rozsudek, 06.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-6afs96202038-rozsudek-0-khec3gt0gvz6"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_102_2019_-_25.md": {
+      "sha256": "559104a81d163c356e458377102fe2b7644a49d9a8d631c47c94ca2f2ef57acd",
+      "display_name": "NSS 7 Afs 102/2019 - 25 (Rozsudek, 05.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs102201925-rozsudek--yfoe5mn8naca"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_105_2019_-_22.md": {
+      "sha256": "73eed1dc70ac344710596bf8b6f8eb3563d9c211b77e7d71ba61e6b4c160e6d5",
+      "display_name": "NSS 7 Afs 105/2019 - 22 (Rozsudek, 20.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs105201922-rozsudek--nwymebwja5zd"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_112_2019_-_35.md": {
+      "sha256": "d89f91ed480154337c3809883148ea9c5d2eb95c74f7317b887603620782a7fc",
+      "display_name": "NSS 7 Afs 112/2019 - 35 (Rozsudek, 21.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs112201935-rozsudek--5t49bqjsrbv0"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_119_2020_-_36.md": {
+      "sha256": "522774d65ac1f7c886946d99e908f7061957a8d8575745acceca6481b8642648",
+      "display_name": "NSS 7 Afs 119/2020 - 36 (Rozsudek, 10.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs119202036-rozsudek--mm2g1s1lt9n2"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_132_2019_-_38.md": {
+      "sha256": "98409412ae3edc48caf3671c0434344e856070a8015b56f030658fa76ada4524",
+      "display_name": "NSS 7 Afs 132/2019 - 38 (Rozsudek, 12.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs132201938-rozsudek--552dliq3c4ap"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_137_2020_-_21.md": {
+      "sha256": "b8e273050e3cba679380d46b20c454f1c97876a618b907e64016b45afd52fc7d",
+      "display_name": "NSS 7 Afs 137/2020 - 21 (Rozsudek, 03.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs137202021-rozsudek--9ezx8z5kx2jk"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_149_2019_-_34.md": {
+      "sha256": "3a3d3cf855b9c3b06d7029fc51d940e4fafa7c031ea60fa1e268d020d20879cb",
+      "display_name": "NSS 7 Afs 149/2019 - 34 (Rozsudek, 13.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs149201934-rozsudek--87kvttz24u5t"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_163_2019_-_25.md": {
+      "sha256": "b2423550118c5e1a49bd64260a97865f0aeb21c2f813001e030836a521987dcd",
+      "display_name": "NSS 7 Afs 163/2019 - 25 (Rozsudek, 26.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs163201925-rozsudek--68e3detd9b8d"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_16_2020_-_19.md": {
+      "sha256": "c74513be859d9f2591ca64d69c224679fe0a030635a2421c767d5d763d5ec8d3",
+      "display_name": "NSS 7 Afs 16/2020 - 19 (Rozsudek, 03.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs16202019-rozsudek-0-dd8bnca0hdbu"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_176_2019_-_26.md": {
+      "sha256": "3a76b7caf362969674d0a415bfb699e97d501a321d4ee9775fc24d52a690d9bd",
+      "display_name": "NSS 7 Afs 176/2019 - 26 (Rozsudek, 13.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs176201926-rozsudek--3au48w05oc4w"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_18_2020_-_29.md": {
+      "sha256": "e83de67b6124a89bc06dd0fd1d5188859f74819d9d27737f0a85f6c28f399cee",
+      "display_name": "NSS 7 Afs 18/2020 - 29 (Rozsudek, 10.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs18202029-rozsudek-1-kaz01gxcmyxz"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_194_2019_-_43.md": {
+      "sha256": "8c91d82346913e64e76a9d963aafac49ad71da283d7279d942b0d5910d061c13",
+      "display_name": "NSS 7 Afs 194/2019 - 43 (Rozsudek, 13.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs194201943-rozsudek--dux71cvxpu48"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_198_2020_-_20.md": {
+      "sha256": "784fef1e28407eaca4b5fde12244840a6b9fb0031bd7e3cae74352796d775768",
+      "display_name": "NSS 7 Afs 198/2020 - 20 (Rozsudek, 05.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs198202020-rozsudek--5tl36x013qhh"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_22_2019_-_43.md": {
+      "sha256": "86cfc0cf81f3e70e53a9f23ab856392368a011709738d7c191ae8aa0b36682a4",
+      "display_name": "NSS 7 Afs 22/2019 - 43 (Rozsudek, 11.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs22201943-rozsudek-1-f5ic5az2h8g6"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_231_2019_-_17.md": {
+      "sha256": "a75e8ef4c1655cb2598fca6014da3600f8ecb19d1d4899eaf00104b6f8840091",
+      "display_name": "NSS 7 Afs 231/2019 - 17 (Rozsudek, 22.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs231201917-rozsudek--1waqtghe9yyw"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_23_2020_-_22.md": {
+      "sha256": "7c5f59ad7ce2d8bd3e51620af7ec8a085e97857f5265a43ff4e9eff65b6b1082",
+      "display_name": "NSS 7 Afs 23/2020 - 22 (Rozsudek, 05.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs23202022-rozsudek-0-ug7lx9xis0bs"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_24_2019_-_44.md": {
+      "sha256": "e600a4e028f958e71e3188df1f9b93a929216d872c1e397f1914d171a5651a6d",
+      "display_name": "NSS 7 Afs 24/2019 - 44 (Rozsudek, 25.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs24201944-rozsudek-2-5iuh0j7ajgpb"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_251_2019_-_29.md": {
+      "sha256": "324f1e3057583e26db7eba642bf6db5d4d0614e15d3db27ad1df1ab8e9bd51bc",
+      "display_name": "NSS 7 Afs 251/2019 - 29 (Rozsudek, 28.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs251201929-rozsudek--r8tbybkptsxg"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_251_2020_-_29.md": {
+      "sha256": "4c216674f69e996ba614745c0fa7597c5181f92c60942a2de294956d2d423b95",
+      "display_name": "NSS 7 Afs 251/2020 - 29 (Rozsudek, 03.12.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs251202029-rozsudek--bssarg1frep5"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_32_2020_-_22.md": {
+      "sha256": "ad0fc9606b4f04dc41c9faba03b3bc99f9324022db8db33b95197b033bc47d5a",
+      "display_name": "NSS 7 Afs 32/2020 - 22 (Rozsudek, 12.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs32202022-rozsudek-1-plnb943j1o1c"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_34_2019_-_41.md": {
+      "sha256": "b7846188877da65bfc9e2c8e651bbd1f87afc25272460af025b9d6fa657c1c85",
+      "display_name": "NSS 7 Afs 34/2019 - 41 (Rozsudek, 20.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs34201941-rozsudek-2-x02mzq5gdgop"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_35_2020_-_52.md": {
+      "sha256": "77960611919bd20d7767e1b351295709fcd4aaebea1bf4f2a8bc3d16dcdf3a8a",
+      "display_name": "NSS 7 Afs 35/2020 - 52 (Rozsudek, 12.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs35202052-rozsudek-1-q7xru6t06a5m"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_38_2020_-_31.md": {
+      "sha256": "2399065b773c8ab3c4a94f90974184ce202c1b989ad4bc9dd134abed8cb0ef7f",
+      "display_name": "NSS 7 Afs 38/2020 - 31 (Rozsudek, 10.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs38202031-rozsudek-1-sd1ayshdzgp8"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_390_2019_-_44.md": {
+      "sha256": "4c9cbdc48c7c27f11a072b2948c54a8b6e5cb52394716185121d7e806d459f69",
+      "display_name": "NSS 7 Afs 390/2019 - 44 (Rozsudek, 02.07.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs390201944-rozsudek--f52x0eighecw"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_399_2019_-_73.md": {
+      "sha256": "051f1f2690fcae8367edf62f2932b65430ceb91f134badff9cf2ecc59e293d16",
+      "display_name": "NSS 7 Afs 399/2019 - 73 (Rozsudek, 15.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs399201973-rozsudek--v2kley581o5l"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_402_2017_-_48.md": {
+      "sha256": "7e2bd472553cad541c602c864376cdb78fddc9bc9083ff65f7a4c7a2b08e5f59",
+      "display_name": "NSS 7 Afs 402/2017 - 48 (Rozsudek, 07.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs402201748-rozsudek--wz6ohkljnned"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_420_2018_-_37.md": {
+      "sha256": "448f9808af02beb7f9586a77ead78472b22d9b46ca6f2510a36abda886d866f9",
+      "display_name": "NSS 7 Afs 420/2018 - 37 (Rozsudek, 20.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs420201837-rozsudek--n54w0un5dro9"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_422_2019_-_40.md": {
+      "sha256": "75989c44518b676403b654f4e95263d19f6ed37344657b78d7a5e4df2a7d6b21",
+      "display_name": "NSS 7 Afs 422/2019 - 40 (Rozsudek, 09.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs422201940-rozsudek--1yqqk4yrx86j"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_423_2018_-_54.md": {
+      "sha256": "7a36df509b5b1441f93f493b83533131479f9c2083b7a63e6a47844415cb5d95",
+      "display_name": "NSS 7 Afs 423/2018 - 54 (Rozsudek, 23.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs423201854-rozsudek--qt5b0m7d9mlw"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_428_2019_-_39.md": {
+      "sha256": "6c3b587a3bc1242f7ffb2d9325ba343a2ae420bdbfe3648cb55ccfa7f97a47fd",
+      "display_name": "NSS 7 Afs 428/2019 - 39 (Rozsudek, 13.08.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs428201939-rozsudek--qp7hd52picqu"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_434_2018_-_37.md": {
+      "sha256": "6af4f91e2a7403c5a0415e30d0b1997f05cb359d465dcb63551045668e1f7f7d",
+      "display_name": "NSS 7 Afs 434/2018 - 37 (Rozsudek, 12.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs434201837-rozsudek--td4f0chfnb1z"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_437_2018_-_47.md": {
+      "sha256": "a7a50b6beb4e99c8403fa8b0ba213366420cb7519dd079385acdcb2ea60816df",
+      "display_name": "NSS 7 Afs 437/2018 - 47 (Rozsudek, 23.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs437201847-rozsudek--po29cert7vhj"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_440_2018_-_63.md": {
+      "sha256": "8d12bb9e26ca1a899ceacc8a09b749a94d813fe4b5643408a93517f6ea38bc71",
+      "display_name": "NSS 7 Afs 440/2018 - 63 (Rozsudek, 23.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs440201863-rozsudek--9xrqw07uztb8"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_447_2018_-_55.md": {
+      "sha256": "fa46cc501a1ca795ce147e90c1c8d5b4e27d01386842a785559312f59177827c",
+      "display_name": "NSS 7 Afs 447/2018 - 55 (Rozsudek, 25.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs447201855-rozsudek--iqsad3xh07y4"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_452_2018_-_26.md": {
+      "sha256": "3d0b45942ad92fb300d2701983c821669d0faeee3d199c1de00ca0a79d27abcc",
+      "display_name": "NSS 7 Afs 452/2018 - 26 (Rozsudek, 17.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs452201826-rozsudek--y67qxuf2xcav"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_453_2018_-_26.md": {
+      "sha256": "8af156ade57ea61b9e017ef99ee8c0fbb99a41badd4ad4d3299edb7d7149f92f",
+      "display_name": "NSS 7 Afs 453/2018 - 26 (Rozsudek, 10.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs453201826-rozsudek--dymyicks9h0d"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_472_2018_-_57.md": {
+      "sha256": "0e0b5a60f136f7ee7178a0af18317f2ffa2724a2a8d457bdf7d14fec81f8cffc",
+      "display_name": "NSS 7 Afs 472/2018 - 57 (Rozsudek, 20.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs472201857-rozsudek--zpe7kazypu2w"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_489_2018_-_27.md": {
+      "sha256": "3b84d719c7d60bee3c866c91a659b5167214164217c6ffbfd2b5f1043fd4f21b",
+      "display_name": "NSS 7 Afs 489/2018 - 27 (Rozsudek, 23.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs489201827-rozsudek--ixycd890p9ve"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_495_2018_-_33.md": {
+      "sha256": "a67a2bb91d3e381879082c5dcf654f145f1509242f0c69661ecc76baf4c7a56e",
+      "display_name": "NSS 7 Afs 495/2018 - 33 (Rozsudek, 30.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs495201833-rozsudek--hk4loxu0qq0g"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_523_2018_-_35.md": {
+      "sha256": "559f4389b1dc62848246bbdc67436dc24c490f1af9aa70772b936c57ccd26f1c",
+      "display_name": "NSS 7 Afs 523/2018 - 35 (Rozsudek, 12.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs523201835-rozsudek--utsdi13w0bpa"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_563_2018_-_26.md": {
+      "sha256": "2fa879f90e676d28f1780d16b30248656af81c7409dfee7e9dd70c950a004082",
+      "display_name": "NSS 7 Afs 563/2018 - 26 (Rozsudek, 22.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs563201826-rozsudek--bbq3hbmhy021"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_570_2018_-_21.md": {
+      "sha256": "31d352aa11c11eba3864a5b448301cbea06877d30c46cc3beebb0e76ede89f07",
+      "display_name": "NSS 7 Afs 570/2018 - 21 (Rozsudek, 09.04.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs570201821-rozsudek--v5mk4fzz8ndq"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_58_2019_-_34.md": {
+      "sha256": "880330fef648fd3bb9e4451d3fe7cf800b88cd103ad2d925035e576291f41b76",
+      "display_name": "NSS 7 Afs 58/2019 - 34 (Rozsudek, 17.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs58201934-rozsudek-1-3dwq0xcpa9te"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_63_2019_-_31.md": {
+      "sha256": "2faf6b6fb6c06a1a0ff94788ec11eb5bf98145b67171867823765bafd4e923b3",
+      "display_name": "NSS 7 Afs 63/2019 - 31 (Rozsudek, 24.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs63201931-rozsudek-2-8kcwcr52zkas"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_73_2019_-_37.md": {
+      "sha256": "eacf2431c78a4abb67ff64b0b4e2c290b4001cf7decf5f7c0027358f771f705f",
+      "display_name": "NSS 7 Afs 73/2019 - 37 (Rozsudek, 24.09.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs73201937-rozsudek-2-47eews3sx59y"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_74_2020_-_31.md": {
+      "sha256": "466442c8abf203305d89fa3f53d733de8195552e386c12ca18ed205319b4dc96",
+      "display_name": "NSS 7 Afs 74/2020 - 31 (Rozsudek, 19.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs74202031-rozsudek-1-o9qrsi2803w5"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_79_2019_-_24.md": {
+      "sha256": "d7ff9019f9c01b60e318006cd3c8bad75c5bac990b21b4d8f8bf9fb77d084532",
+      "display_name": "NSS 7 Afs 79/2019 - 24 (Rozsudek, 07.10.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs79201924-rozsudek-0-nl3iqo7wwj0y"
+    },
+    "judikatura/Afs/2020/NSS_7_Afs_90_2019_-_59.md": {
+      "sha256": "ce08286e5656d14e0062eeb1c3026693f20a37f1550a1eb074c63b73fbf089ba",
+      "display_name": "NSS 7 Afs 90/2019 - 59 (Rozsudek, 19.11.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-7afs90201959-rozsudek-1-azsb7rticgx3"
+    },
+    "judikatura/Afs/2020/NSS_8_Afs_103_2017_-_50.md": {
+      "sha256": "2c534dcee65cf225b8c0efe95a4e31f4455430bd5b99f6f24c62459968205bb5",
+      "display_name": "NSS 8 Afs 103/2017 - 50 (Rozsudek, 30.07.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs103201750-rozsudek--zdcmgs90g90n"
+    },
+    "judikatura/Afs/2020/NSS_8_Afs_112_2017_-_69.md": {
+      "sha256": "569918cd6fc3afffe73e033dc41310e0935a34f5abef273d7fb42a0d623ff4d0",
+      "display_name": "NSS 8 Afs 112/2017 - 69 (Rozsudek, 29.01.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs112201769-rozsudek--yqyxwab5f1nx"
+    },
+    "judikatura/Afs/2020/NSS_8_Afs_112_2019_-_52.md": {
+      "sha256": "3372cae46ea940dcad55e41100c998ff0d543f5f94744658e1a96c1cf65c0e35",
+      "display_name": "NSS 8 Afs 112/2019 - 52 (Rozsudek, 31.03.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs112201952-rozsudek--8q2vl25msbex"
+    },
+    "judikatura/Afs/2020/NSS_8_Afs_115_2018_-_110.md": {
+      "sha256": "6acffdb489be8c9d415c0e858f4462359bedfe2c8c54fe0b2d74a856c091f54e",
+      "display_name": "NSS 8 Afs 115/2018 - 110 (Rozsudek, 02.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs1152018110-rozsudek-vqtxx7e8tbk7"
+    },
+    "judikatura/Afs/2020/NSS_8_Afs_116_2018_-_122.md": {
+      "sha256": "5f8b53c27a6a84d8b206f4f41adfaf121e94acca5618c5e1ce4140b9b7fb2aee",
+      "display_name": "NSS 8 Afs 116/2018 - 122 (Rozsudek, 29.05.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs1162018122-rozsudek-lmrx047dvgdh"
+    },
+    "judikatura/Afs/2020/NSS_8_Afs_128_2018_-_56.md": {
+      "sha256": "294ae8601d0cea288444e445b42d2e5738c2b161f57d9b5eab9e5f2c9021c7b4",
+      "display_name": "NSS 8 Afs 128/2018 - 56 (Rozsudek, 03.06.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs128201856-rozsudek--ba6m6wzey06r"
+    },
+    "judikatura/Afs/2020/NSS_8_Afs_129_2017_-_56.md": {
+      "sha256": "57beb398db0f84c569357b746271aa78d6050237a0f020859a03cb1bf9bbe87d",
+      "display_name": "NSS 8 Afs 129/2017 - 56 (Rozsudek, 11.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs129201756-rozsudek--7aw3iwb1yc5e"
+    },
+    "judikatura/Afs/2020/NSS_8_Afs_14_2018_-_81.md": {
+      "sha256": "ff850f5f15bf113f56d6c7d09b8fd7c07744e55b2301d472933b2a810658174b",
+      "display_name": "NSS 8 Afs 14/2018 - 81 (Rozsudek, 06.02.2020)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-8afs14201881-rozsudek-0-nos8wkestg3q"
     }
   }
 }
