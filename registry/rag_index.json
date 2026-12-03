@@ -35896,6 +35896,21 @@
       "sha256": "618df727a27b7a09cdbd3e3eb30219f8eecc3a93e2744b9ad8c4628ed0f68f72",
       "display_name": "NSS 9 Afs 75/2025 - 68 (Rozsudek, 05.03.2026)",
       "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs75202568-rozsudek-0-zoi9as4r5w4d"
+    },
+    "judikatura/Afs/2026/NSS_9_Afs_78_2025_-_32.md": {
+      "sha256": "dd8e2d7cc77d020f2a151d3946edb838fbac60b1f144ae058ddb4901dca86fdd",
+      "display_name": "NSS 9 Afs 78/2025 - 32 (Rozsudek, 11.06.2026)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs78202532-rozsudek-1-f067eqfypp9w"
+    },
+    "judikatura/Afs/2026/NSS_9_Afs_87_2025_-_47.md": {
+      "sha256": "385c1365e502c203445c3c9beb9cbf75406976930912fd188cdf8174849b9bb5",
+      "display_name": "NSS 9 Afs 87/2025 - 47 (Rozsudek, 18.03.2026)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs87202547-rozsudek-1-hs0e4kznd7uz"
+    },
+    "judikatura/Afs/2026/NSS_9_Afs_96_2025_-_56.md": {
+      "sha256": "ab9c3316d80b815103a7a460b315660953833cd6677d72966dc0460cf861dea6",
+      "display_name": "NSS 9 Afs 96/2025 - 56 (Rozsudek, 26.05.2026)",
+      "document_name": "fileSearchStores/nssdatabase-5mzegkelg89j/documents/nss-9afs96202556-rozsudek-2-228nfvtiwu3d"
     }
   }
 }
